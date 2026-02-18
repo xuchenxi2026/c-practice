@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="输出 10000 以内所有素数的和。/输出 10000 以内所有素数的和。.vcxproj" />
+</Solution>
