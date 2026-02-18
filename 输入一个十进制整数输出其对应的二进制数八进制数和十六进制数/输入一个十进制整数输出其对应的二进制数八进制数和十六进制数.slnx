@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="输入一个十进制整数输出其对应的二进制数八进制数和十六进制数/输入一个十进制整数输出其对应的二进制数八进制数和十六进制数.vcxproj" Id="832349f7-7ac6-4bfd-80e8-bd47e89205fd" />
+</Solution>
