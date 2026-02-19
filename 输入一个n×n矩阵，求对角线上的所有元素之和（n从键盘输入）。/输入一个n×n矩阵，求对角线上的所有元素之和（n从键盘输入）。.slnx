@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="输入一个n×n矩阵，求对角线上的所有元素之和（n从键盘输入）。/输入一个n×n矩阵，求对角线上的所有元素之和（n从键盘输入）。.vcxproj" Id="8b0d4d4d-525d-4277-84b2-d8e6fed4a286" />
+</Solution>
