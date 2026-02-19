@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="编写一个函数，实现对任意 double 类型数组逆序的功能。/编写一个函数，实现对任意 double 类型数组逆序的功能。.vcxproj" Id="bb3364d3-d7ae-4c78-b5ce-640e04dcd8e2" />
+</Solution>
