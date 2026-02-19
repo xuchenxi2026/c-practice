@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="实现从一个整型数组中删除某个数据的功能。/实现从一个整型数组中删除某个数据的功能。.vcxproj" />
+</Solution>
