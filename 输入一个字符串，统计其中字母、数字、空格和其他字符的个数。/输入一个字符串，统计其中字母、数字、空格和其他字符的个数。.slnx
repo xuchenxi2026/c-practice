@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="输入一个字符串，统计其中字母、数字、空格和其他字符的个数。/输入一个字符串，统计其中字母、数字、空格和其他字符的个数。.vcxproj" />
+</Solution>
