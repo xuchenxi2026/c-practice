@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="输入一段英文字符，找出其中出现次数最多的字符。/输入一段英文字符，找出其中出现次数最多的字符。.vcxproj" Id="3b2c8412-25a4-47c1-90fc-d2818882291d" />
+</Solution>
