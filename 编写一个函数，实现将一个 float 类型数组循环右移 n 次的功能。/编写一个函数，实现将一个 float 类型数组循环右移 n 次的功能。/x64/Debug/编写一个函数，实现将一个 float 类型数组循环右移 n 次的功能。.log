@@ -1,0 +1,9 @@
+﻿  源.cpp
+D:\code\c-practice\编写一个函数，实现将一个 float 类型数组循环右移 n 次的功能。\编写一个函数，实现将一个 float 类型数组循环右移 n 次的功能。\源.cpp(10,18): warning C4305: “初始化”: 从“double”到“float”截断
+D:\code\c-practice\编写一个函数，实现将一个 float 类型数组循环右移 n 次的功能。\编写一个函数，实现将一个 float 类型数组循环右移 n 次的功能。\源.cpp(10,23): warning C4305: “初始化”: 从“double”到“float”截断
+D:\code\c-practice\编写一个函数，实现将一个 float 类型数组循环右移 n 次的功能。\编写一个函数，实现将一个 float 类型数组循环右移 n 次的功能。\源.cpp(10,29): warning C4305: “初始化”: 从“double”到“float”截断
+D:\code\c-practice\编写一个函数，实现将一个 float 类型数组循环右移 n 次的功能。\编写一个函数，实现将一个 float 类型数组循环右移 n 次的功能。\源.cpp(10,35): warning C4305: “初始化”: 从“double”到“float”截断
+D:\code\c-practice\编写一个函数，实现将一个 float 类型数组循环右移 n 次的功能。\编写一个函数，实现将一个 float 类型数组循环右移 n 次的功能。\源.cpp(10,40): warning C4305: “初始化”: 从“double”到“float”截断
+D:\code\c-practice\编写一个函数，实现将一个 float 类型数组循环右移 n 次的功能。\编写一个函数，实现将一个 float 类型数组循环右移 n 次的功能。\源.cpp(10,46): warning C4305: “初始化”: 从“double”到“float”截断
+D:\code\c-practice\编写一个函数，实现将一个 float 类型数组循环右移 n 次的功能。\编写一个函数，实现将一个 float 类型数组循环右移 n 次的功能。\源.cpp(10,52): warning C4305: “初始化”: 从“double”到“float”截断
+  编写一个函数，实现将一个 float 类型数组循环右移 n 次的功能。.vcxproj -> D:\code\c-practice\编写一个函数，实现将一个 float 类型数组循环右移 n 次的功能。\x64\Debug\编写一个函数，实现将一个 float 类型数组循环右移 n 次的功能。.exe
