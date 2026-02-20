@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\code\\c-practice\\10.\u81EA\u5DF1\u5B9E\u73B0 strcat \u51FD\u6570\u3002\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{72699E0F-5208-4316-B4DD-82A45A9EB898}|10.\u81EA\u5DF1\u5B9E\u73B0 strcat \u51FD\u6570\u3002\\10.\u81EA\u5DF1\u5B9E\u73B0 strcat \u51FD\u6570\u3002.vcxproj|D:\\code\\c-practice\\10.\u81EA\u5DF1\u5B9E\u73B0 strcat \u51FD\u6570\u3002\\10.\u81EA\u5DF1\u5B9E\u73B0 strcat \u51FD\u6570\u3002\\\u6E90.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{72699E0F-5208-4316-B4DD-82A45A9EB898}|10.\u81EA\u5DF1\u5B9E\u73B0 strcat \u51FD\u6570\u3002\\10.\u81EA\u5DF1\u5B9E\u73B0 strcat \u51FD\u6570\u3002.vcxproj|solutionrelative:10.\u81EA\u5DF1\u5B9E\u73B0 strcat \u51FD\u6570\u3002\\\u6E90.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u6E90.c",
+              "DocumentMoniker": "D:\\code\\c-practice\\10.\u81EA\u5DF1\u5B9E\u73B0 strcat \u51FD\u6570\u3002\\10.\u81EA\u5DF1\u5B9E\u73B0 strcat \u51FD\u6570\u3002\\\u6E90.c",
+              "RelativeDocumentMoniker": "10.\u81EA\u5DF1\u5B9E\u73B0 strcat \u51FD\u6570\u3002\\\u6E90.c",
+              "ToolTip": "D:\\code\\c-practice\\10.\u81EA\u5DF1\u5B9E\u73B0 strcat \u51FD\u6570\u3002\\10.\u81EA\u5DF1\u5B9E\u73B0 strcat \u51FD\u6570\u3002\\\u6E90.c",
+              "RelativeToolTip": "10.\u81EA\u5DF1\u5B9E\u73B0 strcat \u51FD\u6570\u3002\\\u6E90.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-02-20T00:43:33.52Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

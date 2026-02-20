@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="10.自己实现 strcat 函数。/10.自己实现 strcat 函数。.vcxproj" />
+</Solution>
