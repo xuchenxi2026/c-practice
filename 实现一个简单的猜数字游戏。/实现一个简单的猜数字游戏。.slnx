@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="实现一个简单的猜数字游戏。/实现一个简单的猜数字游戏。.vcxproj" />
+</Solution>
