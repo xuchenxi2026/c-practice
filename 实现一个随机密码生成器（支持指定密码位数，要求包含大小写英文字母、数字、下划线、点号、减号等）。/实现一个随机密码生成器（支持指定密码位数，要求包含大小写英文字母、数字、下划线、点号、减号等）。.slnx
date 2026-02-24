@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="实现一个随机密码生成器（支持指定密码位数，要求包含大小写英文字母、数字、下划线、点号、减号等）。/实现一个随机密码生成器（支持指定密码位数，要求包含大小写英文字母、数字、下划线、点号、减号等）。.vcxproj" />
-</Solution>
