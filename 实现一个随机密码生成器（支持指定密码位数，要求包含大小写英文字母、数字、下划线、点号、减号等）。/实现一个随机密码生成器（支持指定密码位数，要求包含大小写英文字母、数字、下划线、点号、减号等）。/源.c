@@ -27,12 +27,14 @@ int main() {
     password[3] = special[rand() % 3];
 
 
-    for (int i = 4; i < length; i++) {
+    for (int i = 4; i < length; i++)
+    {
         password[i] = all[rand() % 65];
     }
     password[length] = '\0';
 
-    for (int i = length - 1; i > 0; i--) {
+    for (int i = length - 1; i > 0; i--)
+    {
         int j = rand() % (i + 1);
         char temp = password[i];
         password[i] = password[j];
