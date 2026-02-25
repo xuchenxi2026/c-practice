@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="学生录入/学生录入.vcxproj" Id="0c361396-95c9-4817-a0c9-84b6a5328133" />
+</Solution>

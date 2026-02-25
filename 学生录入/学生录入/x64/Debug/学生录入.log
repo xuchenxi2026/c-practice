@@ -1,0 +1,3 @@
+﻿  源.c
+D:\code\c-practice\学生录入\学生录入\源.c(76,7): warning C4101: “mname”: 未引用的局部变量
+  学生录入.vcxproj -> D:\code\c-practice\学生录入\x64\Debug\学生录入.exe
