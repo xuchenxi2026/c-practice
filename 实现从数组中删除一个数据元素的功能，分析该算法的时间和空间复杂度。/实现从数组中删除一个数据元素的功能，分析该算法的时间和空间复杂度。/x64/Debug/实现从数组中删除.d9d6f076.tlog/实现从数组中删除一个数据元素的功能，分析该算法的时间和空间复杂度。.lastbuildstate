@@ -1,0 +1,2 @@
+PlatformToolSet=v145:VCToolArchitecture=Native64Bit:VCToolsVersion=14.50.35717:VCServicingVersionCompilers=14.50.35724:TargetPlatformVersion=10.0.26100.0:
+Debug|x64|D:\code\c-practice\实现从数组中删除一个数据元素的功能，分析该算法的时间和空间复杂度。\|

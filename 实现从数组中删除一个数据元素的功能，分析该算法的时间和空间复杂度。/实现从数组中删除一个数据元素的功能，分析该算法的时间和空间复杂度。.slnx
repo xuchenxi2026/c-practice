@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="实现从数组中删除一个数据元素的功能，分析该算法的时间和空间复杂度。/实现从数组中删除一个数据元素的功能，分析该算法的时间和空间复杂度。.vcxproj" />
+</Solution>
