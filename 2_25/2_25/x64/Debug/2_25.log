@@ -1,0 +1,3 @@
+﻿  源.c
+D:\code\c-practice\2_25\2_25\源.c(28,8): warning C4244: “函数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+  2_25.vcxproj -> D:\code\c-practice\2_25\x64\Debug\2_25.exe
