@@ -8,8 +8,7 @@
 
 void swap(int* a, int* b);
 void buttle_sort(int* data, int sz);
-void select_sort(int* data, int sz);
-void insert_sort(int* data, int sz);
+void select_sort(int* data, int sz);void insert_sort(int* data, int sz);
 void quick_sort(int* data, int sz);
 
 int main()
@@ -32,16 +31,20 @@ int main()
 	{
 		arr[i] = rand() % range + min;
 	}
-//	buttle_sort(arr, count);
-//	select_sort(arr, count);
-//	insert_sort(arr, count);
-	quick_sort(arr, count);
+
+	time_t start, end;
+	time(&start);
+	buttle_sort(arr, count);
+	//select_sort(arr, count);
+	//insert_sort(arr, count);
+	//quick_sort(arr, count);
+	time(&end);
 	for (int i = 0; i < count; i++)
 	{
 		printf("%d ", arr[i]);
 	}
-
-
+	free(arr);
+	printf("%ld", -start + end);
 	return 0;
 }
 
