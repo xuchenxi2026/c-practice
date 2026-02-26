@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="链表/链表.vcxproj" Id="330d1994-3e33-447a-a838-edde72efb0aa" />
+</Solution>
