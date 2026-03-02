@@ -1,4 +1,4 @@
-#define _CRT_SECURE_NO_WARNINGS
+
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -229,7 +229,7 @@ int main()
         p->id = i;
 
         char buffer[64];
-        sprintf(buffer, "%dºÅÓÌÌ«", i);
+        sprintf(buffer, "%dï¿½ï¿½ï¿½ï¿½Ì«", i);
         p->name = my_strdup(buffer);
 
         slist_push_back(&circle, p);
@@ -246,7 +246,7 @@ int main()
     }
 
     printf("\n=== Game Over ===\n");
-    printf("ÐÒ´æÕß:\n");
+    printf("ï¿½Ò´ï¿½ï¿½ï¿½:\n");
     slist_traverse(&circle, person_dump);
     printf("\n");
 
