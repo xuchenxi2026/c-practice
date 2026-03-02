@@ -220,8 +220,6 @@ int main()
     int n = 41;
     int m = 3;
 
-    printf("=== Josephus Problem (N=%d, M=%d, Survivors=2) ===\n", n, m);
-
     slist_t circle;
     slist_init(&circle);
 
@@ -237,9 +235,7 @@ int main()
         slist_push_back(&circle, p);
     }
 
-    printf("Initial Circle:\n");
     slist_traverse(&circle, person_dump);
-    printf("\n\nStart Killing...\n");
 
     g_step = m;
     g_current_count = 0;
@@ -250,7 +246,7 @@ int main()
     }
 
     printf("\n=== Game Over ===\n");
-    printf("The 2 Survivors are:\n");
+    printf("–“¥Ê’ﬂ:\n");
     slist_traverse(&circle, person_dump);
     printf("\n");
 
